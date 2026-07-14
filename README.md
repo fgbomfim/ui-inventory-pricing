@@ -1,10 +1,10 @@
-# Estoque & Precificação — Frontend
+# ui-inventory-pricing
 
 Painel do sistema de controle de estoque e vendas com foco em precificação
 e rentabilidade para vendedores de marketplace (Amazon, Mercado Livre,
 Shopee etc.).
 
-Repositório irmão do backend: `estoque-precificacao-backend` (API Express
+Repositório irmão do backend: [`ms-inventory-pricing`](../ms-inventory-pricing) (API Express
 que precisa estar rodando para o painel funcionar).
 
 ## Stack
